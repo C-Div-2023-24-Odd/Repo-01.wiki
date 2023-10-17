@@ -4,7 +4,7 @@
 |               1 | Should the machine be automatic or manual? | AUTOMATIC |OBJECTIVE|
 | 2 | Machine should be fixed or portable?| PORTABLE|OBJECTIVE|
 |3|What should be the maximum weight of Machine?|LESS THAN 4KGS|CONSTRAINT|
-|4|What should be the Size of Machine?|2/2FEET|CONSTRAINT|
+|4|What should be the Size of Machine?|2X2X2 CUBIC FEET|CONSTRAINT|
 |5|How many grams of corn should it pop once|50gm|CONSTRAINT|
 |6|Should the machine be user friendly?|yes|OBJECTIVE|
 |7|What other features are expected?|It should have a indicator to signal process completion,It must be clean and hygienic,Should sense the bottle|FUNCTION|
@@ -30,7 +30,7 @@
 | Column 1 Header | Column 2 Header | 
 |-----------------|-----------------|
 | 1 | MACHINE SHOULD BE LIGHT WEIGHT| 
-| 2 | Dimensions 2/2 ft | 
+| 2 | Dimensions 2X2X2 CUBIC ft | 
 |3|50GM OF CORN SHOULD BE POPPED AT ONCE|
 |4|The machine should work for 30MINS continuously|
 |5|Machine should be durable for 50 USES|
